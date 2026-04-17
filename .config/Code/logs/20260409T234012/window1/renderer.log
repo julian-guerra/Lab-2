@@ -1,0 +1,22 @@
+2026-04-09 23:40:14.308 [info] Started local extension host with pid 67533.
+2026-04-09 23:40:15.062 [info] MCP Registry configured: https://api.mcp.github.com
+2026-04-09 23:40:15.282 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-04-09 23:40:17.167 [info] [perf] Render performance baseline is 13ms
+2026-04-09 23:40:35.190 [error] An unknown error occurred. Please consult the log for more details.
+2026-04-14 02:34:02.538 [warning] [LM] Failed to request chat control data Failed to fetch
+2026-04-14 21:08:49.526 [error] TypeError: Failed to fetch
+    at xLo (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4976:49486)
+    at vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4976:50782
+    at Odt.logAndRequest (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:935:10291)
+    at Odt.request (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4976:50762)
+    at PGe.doFetchAlerts (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5342:6901)
+    at PGe.fetchAlerts (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5342:6794)
+    at vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5342:6685
+    at vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:406:80444
+2026-04-15 04:25:54.721 [error] Error: Fetch timeout: 20000ms
+    at xLo (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4976:49696)
+    at async Odt.logAndRequest (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:935:10285)
+    at async PGe.doFetchAlerts (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5342:6875)
+    at async PGe.fetchAlerts (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5342:6783)
+2026-04-15 04:26:00.222 [warning] [LM] Failed to request chat control data Failed to fetch
+2026-04-16 23:04:00.743 [error] An unknown error occurred. Please consult the log for more details.

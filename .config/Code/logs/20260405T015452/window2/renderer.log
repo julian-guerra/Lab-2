@@ -1,0 +1,27 @@
+2026-04-05 02:12:03.441 [info] Started local extension host with pid 46268.
+2026-04-05 02:12:04.063 [info] MCP Registry configured: https://api.mcp.github.com
+2026-04-05 02:12:04.327 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-04-05 02:12:06.199 [info] [perf] Render performance baseline is 17ms
+2026-04-05 02:23:45.250 [error] An unknown error occurred. Please consult the log for more details.
+2026-04-07 04:48:57.691 [error] Error: Fetch timeout: 20000ms
+    at xLo (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4976:49696)
+    at async Odt.logAndRequest (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:935:10285)
+    at async PGe.doFetchAlerts (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5342:6875)
+    at async PGe.fetchAlerts (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5342:6783)
+2026-04-07 04:49:04.907 [error] TypeError: Failed to fetch
+    at xLo (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4976:49486)
+    at vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4976:50782
+    at Odt.logAndRequest (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:935:10291)
+    at Odt.request (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4976:50762)
+    at PGe.doFetchAlerts (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5342:6901)
+    at PGe.fetchAlerts (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5342:6794)
+    at vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5342:6685
+    at vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:406:80444
+2026-04-07 04:54:24.613 [warning] [LM] Failed to request chat control data Failed to fetch
+2026-04-07 04:56:59.935 [error] Error: Fetch timeout: 20000ms
+    at xLo (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4976:49696)
+    at async Odt.logAndRequest (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:935:10285)
+    at async PGe.doFetchAlerts (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5342:6875)
+    at async PGe.fetchAlerts (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5342:6783)
+2026-04-07 04:59:51.317 [warning] [LM] Failed to request chat control data Failed to fetch
+2026-04-07 05:05:22.151 [warning] [LM] Failed to request chat control data Failed to fetch

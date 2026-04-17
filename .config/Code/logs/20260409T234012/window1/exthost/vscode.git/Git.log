@@ -1,0 +1,4 @@
+2026-04-09 23:40:15.813 [info] [main] Log level: Info
+2026-04-09 23:40:15.813 [info] [main] Validating found git in: "git"
+2026-04-09 23:40:15.813 [warning] Unable to find git. Error: spawn git ENOENT
+2026-04-09 23:40:15.813 [warning] [main] Failed to create model: Error: Git installation not found.

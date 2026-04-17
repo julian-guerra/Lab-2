@@ -1,0 +1,172 @@
+2026-03-20 02:00:27.304 [info] update#setState idle
+2026-03-20 02:00:57.030 [info] update#setState checking for updates
+2026-03-20 02:00:57.034 [info] update#setState idle
+2026-03-20 02:01:43.593 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-20 02:03:20.864 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-23 23:03:14.764 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-23 23:11:59.149 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-23 23:16:48.834 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-23 23:20:02.308 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-23 23:24:58.188 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-23 23:25:10.025 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-23 23:27:04.434 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-23 23:32:02.512 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-23 23:35:59.887 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-23 23:41:09.729 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-23 23:48:41.859 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-23 23:48:51.751 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-23 23:51:41.164 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-23 23:52:54.184 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-23 23:52:59.201 [error] No ptyHost heartbeat after 12 seconds
+2026-03-23 23:53:07.512 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-23 23:55:05.271 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-23 23:55:11.467 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-23 23:56:11.358 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-23 23:57:29.644 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-23 23:59:23.155 [info] update#setState checking for updates
+2026-03-23 23:59:23.159 [info] update#setState idle
+2026-03-23 23:59:49.438 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 00:02:36.456 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 00:07:29.622 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 00:08:51.058 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 00:14:52.418 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 00:21:21.859 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 00:24:39.380 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 00:38:57.417 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 00:43:01.140 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 00:45:08.521 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 00:49:20.133 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 00:50:55.858 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 00:51:13.753 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 00:53:25.122 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 00:59:23.768 [info] update#setState checking for updates
+2026-03-24 00:59:23.770 [info] update#setState idle
+2026-03-24 01:01:35.743 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 01:03:48.153 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 01:15:27.565 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 01:15:55.310 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 01:16:43.740 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 01:20:58.329 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 01:26:23.926 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 01:27:13.368 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 01:32:57.186 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 01:33:35.512 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 01:45:15.076 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 01:46:03.644 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 04:23:06.916 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-24 04:23:06.917 [info] update#setState checking for updates
+2026-03-24 04:23:08.009 [info] update#setState idle
+2026-03-26 23:23:30.464 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-26 23:33:30.264 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-26 23:33:42.252 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-26 23:36:33.872 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-26 23:45:47.358 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-26 23:57:28.865 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-27 00:10:10.327 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-27 00:16:37.782 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-27 00:16:47.164 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-27 00:16:52.166 [error] No ptyHost heartbeat after 12 seconds
+2026-03-27 00:17:26.450 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-27 00:19:41.326 [info] update#setState checking for updates
+2026-03-27 00:19:41.360 [info] update#setState idle
+2026-03-27 00:35:56.269 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-27 00:39:31.312 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-27 00:41:13.504 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-27 00:41:19.707 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-27 00:47:38.177 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-27 00:48:57.158 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-27 00:56:21.780 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-27 00:56:32.788 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-27 01:05:12.214 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-27 01:07:52.274 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-27 01:19:41.332 [info] update#setState checking for updates
+2026-03-27 01:19:41.335 [info] update#setState idle
+2026-03-27 01:21:39.611 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-27 01:27:58.371 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-27 01:28:10.161 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-27 01:36:14.235 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-27 01:36:32.467 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-27 01:39:53.177 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-27 01:43:18.830 [warning] No ptyHost heartbeat after 6 seconds
+2026-03-27 01:43:26.273 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 20:10:26.899 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 20:12:07.984 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 20:12:27.371 [info] update#setState checking for updates
+2026-04-03 20:12:27.384 [info] update#setState idle
+2026-04-03 20:28:35.029 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 20:30:10.293 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 21:00:27.069 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 21:01:22.581 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 21:05:24.320 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 21:07:02.848 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 21:07:07.858 [error] No ptyHost heartbeat after 12 seconds
+2026-04-03 21:12:27.600 [info] update#setState checking for updates
+2026-04-03 21:12:27.612 [info] update#setState idle
+2026-04-03 21:15:15.752 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 21:18:13.220 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 21:23:07.797 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 21:28:04.423 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 21:44:06.106 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 21:47:21.080 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 21:47:26.090 [error] No ptyHost heartbeat after 12 seconds
+2026-04-03 21:53:44.492 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 21:55:02.171 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 22:03:13.016 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 22:12:27.628 [info] update#setState checking for updates
+2026-04-03 22:12:27.647 [info] update#setState idle
+2026-04-03 22:19:59.773 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 22:26:21.076 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 22:50:54.002 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 23:01:17.847 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 23:04:20.098 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 23:05:22.977 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 23:08:00.628 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 23:08:05.648 [error] No ptyHost heartbeat after 12 seconds
+2026-04-03 23:09:38.579 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 23:12:27.708 [info] update#setState checking for updates
+2026-04-03 23:12:27.729 [info] update#setState idle
+2026-04-03 23:23:59.310 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 23:25:45.853 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 23:31:59.164 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-03 23:33:13.582 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 00:35:59.169 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 00:35:59.171 [info] update#setState checking for updates
+2026-04-04 00:35:59.329 [info] update#setState idle
+2026-04-04 00:40:20.280 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 00:41:37.504 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 00:47:47.739 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 00:53:54.237 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 01:04:46.447 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 01:26:06.950 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 01:28:27.963 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 01:35:59.181 [info] update#setState checking for updates
+2026-04-04 01:35:59.187 [info] update#setState idle
+2026-04-04 01:44:48.479 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 02:51:27.096 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 02:51:27.105 [info] update#setState checking for updates
+2026-04-04 02:51:27.145 [info] update#setState idle
+2026-04-04 02:53:04.624 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 02:58:05.517 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 03:02:19.892 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 03:09:38.335 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 03:14:34.341 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 03:18:23.181 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 03:18:56.006 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 03:28:00.648 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 03:32:15.675 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 03:51:27.674 [info] update#setState checking for updates
+2026-04-04 03:51:27.687 [info] update#setState idle
+2026-04-04 03:55:17.036 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 04:14:23.237 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 04:18:15.973 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 04:45:00.115 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 04:51:28.511 [info] update#setState checking for updates
+2026-04-04 04:51:28.513 [info] update#setState idle
+2026-04-04 04:55:46.263 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 04:58:06.108 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 05:04:23.020 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 05:06:50.840 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 05:12:09.437 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 05:14:51.485 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 05:15:18.126 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-04 05:29:11.793 [info] Extension host with pid 10113 exited with code: 0, signal: unknown.

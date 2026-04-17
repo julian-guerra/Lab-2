@@ -1,0 +1,13 @@
+2026-03-20 02:00:28.697 [info] Started local extension host with pid 10113.
+2026-03-20 02:00:31.067 [info] MCP Registry configured: https://api.mcp.github.com
+2026-03-20 02:00:31.203 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-03-20 02:00:31.629 [info] [perf] Render performance baseline is 36ms
+2026-03-23 23:16:19.481 [error] An unknown error occurred. Please consult the log for more details.
+2026-03-24 04:23:17.643 [warning] [LM] Failed to request chat control data Offline
+2026-03-24 04:23:17.667 [error] Offline: Offline
+    at xLo (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4976:49635)
+    at async Odt.logAndRequest (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:935:10285)
+    at async PGe.doFetchAlerts (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5342:6875)
+    at async PGe.fetchAlerts (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5342:6783)
+2026-03-27 01:33:47.930 [error] An unknown error occurred. Please consult the log for more details.
+2026-04-04 03:11:26.077 [error] An unknown error occurred. Please consult the log for more details.

@@ -1,0 +1,6 @@
+2026-04-07 04:48:57.650 [error] #108: https://main.vscode-cdn.net/core/stable.json - error GET Fetch timeout: 20000ms
+2026-04-07 04:49:04.892 [error] #109: https://main.vscode-cdn.net/core/stable.json - error GET Failed to fetch
+2026-04-07 04:54:24.606 [error] #110: https://main.vscode-cdn.net/extensions/chat.json - error GET Failed to fetch
+2026-04-07 04:56:59.914 [error] #111: https://main.vscode-cdn.net/core/stable.json - error GET Fetch timeout: 20000ms
+2026-04-07 04:59:51.313 [error] #112: https://main.vscode-cdn.net/extensions/chat.json - error GET Failed to fetch
+2026-04-07 05:05:22.148 [error] #113: https://main.vscode-cdn.net/extensions/chat.json - error GET Failed to fetch

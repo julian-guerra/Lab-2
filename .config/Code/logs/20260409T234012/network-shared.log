@@ -1,0 +1,5 @@
+2026-04-10 02:05:47.468 [error] #29: https://main.vscode-cdn.net/extensions/marketplace.json - error GET Request timeout after 60000ms
+2026-04-14 02:34:02.527 [error] #70: https://main.vscode-cdn.net/extensions/marketplace.json - error GET net::ERR_NAME_NOT_RESOLVED
+2026-04-14 21:08:49.456 [error] #97: https://main.vscode-cdn.net/extensions/marketplace.json - error GET net::ERR_NAME_NOT_RESOLVED
+2026-04-15 04:25:33.795 [error] #118: https://main.vscode-cdn.net/extensions/marketplace.json - error GET Request timeout after 60000ms
+2026-04-15 18:15:22.964 [error] #134: https://main.vscode-cdn.net/extensions/marketplace.json - error GET net::ERR_NETWORK_CHANGED

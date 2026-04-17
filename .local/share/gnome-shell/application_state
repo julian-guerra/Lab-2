@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<application-state>
+  <context id="">
+    <application id="org.gnome.TextEditor.desktop" score="0" last-seen="1776404159"/>
+    <application id="code_code.desktop" score="22770.802734375" last-seen="1776404301"/>
+    <application id="org.gnome.Nautilus.desktop" score="21" last-seen="1776404301"/>
+    <application id="org.gnome.Terminal.desktop" score="20.068603515625" last-seen="1776404011"/>
+    <application id="update-manager.desktop" score="8.65625" last-seen="1776187127"/>
+  </context>
+</application-state>

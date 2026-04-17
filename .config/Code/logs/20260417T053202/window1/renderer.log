@@ -1,0 +1,4 @@
+2026-04-17 05:32:03.967 [info] Started local extension host with pid 23891.
+2026-04-17 05:32:05.724 [info] MCP Registry configured: https://api.mcp.github.com
+2026-04-17 05:32:06.002 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-04-17 05:32:06.800 [info] [perf] Render performance baseline is 11ms

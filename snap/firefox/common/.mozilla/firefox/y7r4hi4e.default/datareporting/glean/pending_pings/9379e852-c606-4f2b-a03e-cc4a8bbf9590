@@ -1,0 +1,3 @@
+/submit/firefox-desktop/usage-reporting/1/9379e852-c606-4f2b-a03e-cc4a8bbf9590
+{"metrics":{"datetime":{"usage.first_run_date":"2026-03-20+00:00"},"counter":{"browser.engagement.uri_count":29,"browser.engagement.active_ticks":60},"string":{"usage.app_channel":"release","usage.app_build":"20260204004611","usage.distribution_id":"canonical-002","usage.os":"Linux","usage.app_display_version":"147.0.3","usage.os_version":"6.17.0-14-generic"},"boolean":{"usage.is_default_browser":true},"uuid":{"usage.profile_id":"55b62eca-e06d-468d-9cf2-4cda8e3166d4","usage.profile_group_id":"5ee12b61-6dbe-483f-a3ea-5947378a75b0"}}}
+{"headers":{},"body_has_info_sections":false,"ping_name":"usage-reporting","uploader_capabilities":[]}

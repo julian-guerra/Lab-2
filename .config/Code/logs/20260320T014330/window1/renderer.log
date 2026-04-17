@@ -1,0 +1,9 @@
+2026-03-20 01:43:31.995 [info] Started local extension host with pid 7811.
+2026-03-20 01:43:32.033 [info] Started initializing default profile extensions in extensions installation folder. file:///home/vboxuser/.vscode/extensions
+2026-03-20 01:43:32.457 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/vboxuser/.vscode/extensions
+2026-03-20 01:43:32.460 [info] MCP Registry configured: https://api.mcp.github.com
+2026-03-20 01:43:32.767 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-03-20 01:43:35.244 [info] [perf] Render performance baseline is 11ms
+2026-03-20 01:44:24.143 [error] Invalid model for label change, rebuilding
+2026-03-20 01:44:41.053 [warning] SettingsEditor2: Settings not included in settingsLayout.ts: extensions.requestTimeout, github.copilot.chat.agent.terminal.allowList, github.copilot.chat.agent.terminal.denyList, terminal.integrated.developer.devMode, terminal.integrated.developer.ptyHost.latency, terminal.integrated.developer.ptyHost.startupDelay, terminal.integrated.enableKittyKeyboardProtocol, terminal.integrated.enableWin32InputMode, chat.autopilot.enabled, chat.autoReply, chat.contextUsage.enabled, chat.customizationsMenu.enabled, chat.experimentalSessionsWindowOverride, chat.exploreAgent.defaultModel, chat.growthNotification.enabled, chat.imageCarousel.enabled, chat.pluginLocations, chat.plugins.enabled, chat.plugins.marketplaces, chat.statusWidget.anonymous, chat.upvoteAnimation, chat.useClaudeHooks, chat.useCustomAgentHooks, chat.useCustomizationsInParentRepositories, imageCarousel.explorerContextMenu.enabled, accessibility.signals.chatResponseReceived, accessibility.signals.chatUserActionRequired
+2026-03-20 01:47:01.329 [error] An unknown error occurred. Please consult the log for more details.

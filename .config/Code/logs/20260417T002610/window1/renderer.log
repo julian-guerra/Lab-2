@@ -1,0 +1,28 @@
+2026-04-17 00:26:12.343 [info] Started local extension host with pid 4428.
+2026-04-17 00:26:14.081 [info] MCP Registry configured: https://api.mcp.github.com
+2026-04-17 00:26:14.189 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-04-17 00:26:15.182 [info] [perf] Render performance baseline is 13ms
+2026-04-17 00:37:32.932 [error] TreeError [DebugRepl] Tree input not set: Error: TreeError [DebugRepl] Tree input not set
+    at qu._updateChildren (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:861:33596)
+    at qu.updateChildren (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:861:33273)
+    at tSe.value (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:3599:39866)
+    at E._deliver (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:405:2892)
+    at E._deliverQueue (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:405:2981)
+    at E.fire (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:405:3316)
+    at $H.setVisible (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1002:3636)
+    at vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1024:17308
+    at Array.map (<anonymous>)
+    at yc.setVisible (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1024:17299)
+    at n.setVisible (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1125:8008)
+    at n2.showComposite (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1249:132735)
+    at n2.showComposite (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1256:10761)
+    at n2.doOpenComposite (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1249:130810)
+    at n2.openComposite (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1249:130383)
+    at n2.doOpenPaneComposite (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1256:17636)
+    at n2.openPaneComposite (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1256:17203)
+    at vZ.run (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1256:8523)
+    at Jr.runAction (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:411:30834)
+    at Jr.run (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:411:30737)
+    at U_e.onClick (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:849:17488)
+    at HTMLLIElement.<anonymous> (vscode-file://vscode-app/snap/code/230/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:849:17175)
+2026-04-17 00:51:52.547 [error] An unknown error occurred. Please consult the log for more details.
